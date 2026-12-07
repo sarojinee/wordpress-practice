@@ -1,0 +1,28 @@
+
+name: PHP Code Check
+
+on:
+  push:
+    branches:
+      - feature-contact-form
+  pull_request:
+    branches:
+      - feature-contact-form
+
+jobs:
+  php-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get repository code
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Check PHP syntax
+        run: |
+          find . -name "*.php" -print0 | xargs -0 -n1 php -l
+ 
