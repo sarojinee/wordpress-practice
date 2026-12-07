@@ -1,0 +1,80 @@
+= 4.5 =
+*    Fixed an issue with the positioning of avatars in comments.
+
+= 4.4 =
+*    Fixed new errors found in the PHP 8.1 scan.
+
+= 4.3 =
+*    Fixed function redeclarations and deprecated warnings.
+*    Ensured safe file loading under PHP 8.1.
+
+= 4.2 =
+*    Resolved E_COMPILE_ERROR: Cannot redeclare posterity_get_user_css().
+
+= 4.1 =
+*    Author URL to be rectified.
+
+= 4.0 =
+*    Compatible with PHP 8.3
+*    Compatible with WordPress 6.9
+*    Footer credentials tweaked
+
+= 3.10 =
+*    Refined footer link
+
+= 3.9 =
+*    Compatibility check with WordPress version 6.8
+
+= 3.8 =
+*    Footer credentials tweaked and Compatibility check with WordPress version 6.7
+
+= 3.7 =
+*    Removed footer link.
+
+= 3.6 =
+*    Resolved Issue Deprecated: is_file(): Passing null to parameter #1 ($filename) of type string is deprecated.
+
+= 3.5 =
+*      Compatibility check with WordPress version 6.5
+*      Footer credentials tweaked	
+
+= 3.4 =
+*	   Checking for nonce security in admin actions.	
+
+= 3.3 =
+*      Compatibility with WordPress 6.4
+*      Added company footer credits
+
+= 3.2 =
+*      Compatibility with WordPress 6.1
+
+= 3.1 =
+*      Compatibility with WordPress 5.9
+*      Resolved Theme Sniffer Issue.
+
+= 3.0 =
+Added upgrade to pro and resolved theme check issues.
+
+= 2.3 =
+Making compatible with WordPress 5.7.2
+Optimized css code and add gb posterity template compatibility code
+Resolved customizer option our theme button down below line issue
+
+= 2.2 =
+WordPress 5.6 compatibility. Gutenberg template added.
+
+= 2.1 =
+Added Search Bar Option In Header Settings  Tools icons - General settings.
+Implemented Documentation Link in theme description.
+
+= 2.0 =
+
+Resolved All Issues Given By Reviewer.
+
+= 1.1 =
+
+Resolved All Issues Given By Reviewer.
+
+= 1.0 =
+
+Initial release
